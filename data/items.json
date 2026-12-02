@@ -1,5 +1,82 @@
 [
   {
+    "id": "e328c9d8425c771bb2f0",
+    "source": "AgID — Notizie",
+    "title": "Intelligenza Artificiale e Accessibilità Digitale: il nuovo webinar AgID il 9 dicembre",
+    "published": "2026-12-02",
+    "summary": "Intelligenza Artificiale e Accessibilità Digitale: il nuovo webinar AgID il 9 dicembre false j.stenta Mer, 12/02/2026 - 12:43 Il 9 dicembre 2026, dalle 10:30 alle 12:30, si terrà il webinar divulgativo organizzato da AgID dal titolo “Intelligenza Artificiale e Accessibilità Digitale: opportunità, limiti e conformità anche alla luce della recente pubblicazione del nuovo standard europeo di accessibilità per prodotti e servizi IT” . &nbsp; Partendo da una domanda chiave - l’Intelligenza Artificiale può davvero aiutare organizzazioni pubbliche e imprese a realizzare servizi digitali accessibili? - l’incontro offrirà una panoramica sull’impatto delle tecnologie intelligenti nel campo dell’inclusione digitale. Nel corso dell'incontro verranno analizzati gli ambiti in cui l’automazione rappresenta un valido supporto e quelli in cui l’intervento umano resta insostituibile, con l’obiettivo di promuovere l’approccio Accessibility by Design fin dalle prime fasi di progettazione e sviluppo. &nbsp; L’appuntamento è rivolto in particolare a Responsabili per la Transizione Digitale (RTD), decision maker, CIO aziendali e software house, ai quali fornirà strumenti utili per orientarsi tra le novità introdotte dalla norma tecnica EN 301 549 versione 4.1.1, conoscere gli usi concreti dell’IA e trarre spunto da esperienze reali già avviate nella Pubblica Amministrazione. &nbsp; Il programma e i relatori L’incontro sarà articolato nei seguenti interventi: “Le novità della nuova norma tecnica EN 301 549 versione 4.1.1” – Roberto Scanu, rappresentante Accessible EU per il settore ICT; “L’Intelli",
+    "link": "https://www.agid.gov.it/it/notizie/intelligenza-artificiale-e-accessibilita-digitale-il-nuovo-webinar-agid-il-9-dicembre",
+    "acts": [],
+    "areas": [
+      "Intelligenza artificiale"
+    ],
+    "topics": [
+      "Intelligenza artificiale",
+      "Piattaforme digitali"
+    ],
+    "seen_at": "2026-12-02T12:30:03.249468+00:00"
+  },
+  {
+    "id": "aa0a78533bbcf7c6a005",
+    "source": "Commissione europea — Shaping Europe's Digital Future",
+    "title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
+    "published": "2026-12-02",
+    "summary": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material Anonymous (not verified) Wed, 12/02/2026 - 02:00 &nbsp; Opening: 02 December 2026 &nbsp; Closing: 08 January 2027 The Commission is collecting feedback on a draft addendum to the guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material. These concern the two prohibitions introduced with the AI Omnibus : AI systems that generate or manipulate non-consensual intimate or sexually explicit material depicting identifiable natural persons (Article 5(1)(ba) of the AI Act)&nbsp; AI systems generating and manipulating material or performance within the meaning of Directive 2011/93/EU (Article 5(bb) of the AI Act).&nbsp; These new prohibitions apply from 2 December 2026 . The prohibitions seek to address the serious risks to human dignity, privacy, sexual autonomy and the rights of children arising from the development and use of such AI systems. The Commission has prepared draft guidelines to facilitate a consistent interpretation and practical application of these prohibitions. This includes clarifying the relevant concepts, the responsibilities of providers and deployers, the circumstances in which AI systems may fall within or outside their scope and the relevance of appropriate mitigation measures. Public consultation The Comission is seeking feedback from: providers and deployers of AI systems developers of general-purpose AI models technical experts civil soci",
+    "link": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+    "acts": [
+      "AI Act"
+    ],
+    "areas": [
+      "Intelligenza artificiale",
+      "Altre normative digitali"
+    ],
+    "topics": [
+      "Intelligenza artificiale",
+      "Privacy",
+      "Novità legislative"
+    ],
+    "seen_at": "2026-12-02T12:30:03.248755+00:00"
+  },
+  {
+    "id": "78e081df22d31bcfe384",
+    "source": "Commissione europea — Shaping Europe's Digital Future",
+    "title": "EU ban on AI ‘nudification' apps starts to apply",
+    "published": "2026-12-02",
+    "summary": "EU ban on AI ‘nudification' apps starts to apply Anonymous (not verified) Wed, 12/02/2026 - 09:58 Starting today, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including ‘nudification' apps, and child sexual abuse material. Such AI systems cannot be placed on the market of the European Union, put into service, or used in the EU. From day one, the European Commission is also acting under the Digital Services Act . It has sent requests for information to Google Play, the Apple App Store, Google Search and Meta about the potential availability and dissemination of ‘nudification' apps on their services and how they have ensured that effective mitigating measures have been taken to prevent such dissemination. App stores are often the main way users access these apps, while search engines are another route. The Commission has asked whether these services have properly assessed the risks of potentially fuelling gender-based violence, what they are doing to stop users, including minors, from downloading illegal apps, and how they are addressing related risks on their services. Under the AI Act, these bans will be enforced by Member States' national authorities and the AI Office. Individuals and organisations can submit a complaint to the competent authorities or enforce them directly in court. A dedicated complaint tool is available for AI systems that fall within the AI Office's remit. Violations can be sanctioned with fines of up to €35 million or, for an undertaking, up to 7% of its total worl",
+    "link": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+    "acts": [
+      "AI Act",
+      "DSA"
+    ],
+    "areas": [
+      "Intelligenza artificiale",
+      "Altre normative digitali"
+    ],
+    "topics": [
+      "Intelligenza artificiale",
+      "Piattaforme digitali"
+    ],
+    "seen_at": "2026-12-02T12:30:03.248170+00:00"
+  },
+  {
+    "id": "acc072bd0768364644fd",
+    "source": "Commissione europea — News",
+    "title": "AI Act ban on nudification apps starts applying",
+    "published": "2026-12-01",
+    "summary": "From 2 December 2026, the ban on nudification apps starts applying. It targets AI systems that generate or manipulate realistic images, videos or audio showing an identifiable person's intimate parts or depicting them in sexually explicit activities without their consent.",
+    "link": "https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en",
+    "acts": [
+      "AI Act"
+    ],
+    "areas": [
+      "Intelligenza artificiale"
+    ],
+    "topics": [
+      "Intelligenza artificiale"
+    ],
+    "seen_at": "2026-12-02T12:30:03.247579+00:00"
+  },
+  {
     "id": "7f59e083da5e8db8147b",
     "source": "Consiglio dell'UE — Comunicati stampa",
     "title": "Keynote speech by the President of the Eurogroup, Kyriakos Pierrakakis, at London Business School, 30 November 2026",
