@@ -1,5 +1,23 @@
 [
   {
+    "id": "391d96b9e0c6ad9520c7",
+    "source": "Commissione europea — Shaping Europe's Digital Future",
+    "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+    "published": "2026-12-08",
+    "summary": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act baertal Tue, 12/08/2026 - 09:16 The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA): Amazon, with respect to Amazon Web Services (AWS), and Microsoft, with respect to Microsoft Azure (Azure). The companies now have six months to ensure full compliance of their cloud services with the applicable DMA obligations. The investigation Today's decisions follow two separate investigations launched on 18 November 2025. During these investigations, the Commission had intense exchanges with the companies concerned as well as the cloud industry at large: cloud customers, alternative cloud providers, independent software vendors and other market players. Following these exchanges, on 25 June 2026, the Commission informed Amazon and Microsoft of its preliminary view that they meet the requirements to be designated as gatekeepers, in relation to their cloud computing services. Today's decisions confirm such findings, in particular that: The two companies are the largest cloud providers in the EU. AWS and Azure are important gateways for countless businesses that need to deploy, operate, and scale digital services for consumers, across a wide range of industries such as travel, healthcare, finance and retail. They have held a durable leading market position for nearly two decades. The size of AWS's and Azure's operations, together with the breadth of their cloud offerings create a strong dependence on the two ecosystems,",
+    "link": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+    "acts": [
+      "DMA"
+    ],
+    "areas": [
+      "Altre normative digitali"
+    ],
+    "topics": [
+      "Mercati digitali"
+    ],
+    "seen_at": "2026-12-08T09:32:19.762854+00:00"
+  },
+  {
     "id": "69ee69855f33a3d7709c",
     "source": "Garante Privacy — News",
     "title": "Sanzione Piaggio, disposta la temporanea rimozione in attesa della decisione del giudice",
