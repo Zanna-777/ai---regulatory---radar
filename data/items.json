@@ -1,5 +1,21 @@
 [
   {
+    "id": "163831b07497aa26ed0f",
+    "source": "EDPB — News",
+    "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+    "published": "2026-12-15",
+    "summary": "Background information Date of final decision: 20/10/2026 National case Controller: Natural person Legal References: Article 5 (Principles relating to processing of personal data), Article 12 (Transparent information, communication and modalities for the exercise of the rights of the data subject), Article 15 (Right to access by the data subject), Article 13 (Information to be provided where personal data are collected from the data subject), Article 30 (Records of processing activities), Article 83 (General conditions for imposing administrative fines), Reference, Reference, Reference Decision: Administrative fine Key words: Health and research Summary of the Decision Origin of the case The Greek Data Protection Authority (DPA) examined a complaint lodged against a natural person (acting as a data controller) concerning the unlawful processing of the complainant’s personal data and the failure to comply with the complainant’s right of access. Key Findings The Greek DPA found that the defendant, a medical student, had unlawfully processed personal data in the context of a private preventive healthcare campaign that he had organised with the aim of providing free screening tests for sexually transmitted infections (STIs) to the general public. More specifically, he had unlawfully conducted diagnostic tests for STIs on individuals, including the complainant, and had retained the test results in a file through which he was able to identify the complainant. The defendant had an organised structure in place and had made specific preparations for conducting the tests in question.",
+    "link": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
+    "acts": [],
+    "areas": [
+      "Altre normative digitali"
+    ],
+    "topics": [
+      "Privacy"
+    ],
+    "seen_at": "2026-12-15T14:02:19.620463+00:00"
+  },
+  {
     "id": "2b3c3a89065f1071a2ba",
     "source": "Garante Privacy — News",
     "title": "Non solo smart toys… a Natale occhio alla privacy",
@@ -14,6 +30,22 @@
       "Privacy"
     ],
     "seen_at": "2026-12-14T11:15:37.688629+00:00"
+  },
+  {
+    "id": "215f1bc95719bf1cf195",
+    "source": "Garante Privacy — News",
+    "title": "Attenti a smart toys e giocattoli con Intelligenza artificiale",
+    "published": "2026-12-13",
+    "summary": "",
+    "link": "https://www.gpdp.it/garante/doc.jsp?ID=10332853",
+    "acts": [],
+    "areas": [
+      "Intelligenza artificiale"
+    ],
+    "topics": [
+      "Intelligenza artificiale"
+    ],
+    "seen_at": "2026-12-15T14:02:19.620514+00:00"
   },
   {
     "id": "5c5c0a2b297e974c2891",
