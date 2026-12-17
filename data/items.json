@@ -1,5 +1,23 @@
 [
   {
+    "id": "9a5c2056b4c56b768923",
+    "source": "Commissione europea — News",
+    "title": "TikTok fined €1.91 billion for addictive design",
+    "published": "2026-12-16",
+    "summary": "The Commission has fined TikTok €1.91 billion for breaching the Digital Services Act by neglecting the harmful impact of its addictive design on the physical and mental well-being of users, in particular minors and vulnerable adults.",
+    "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+    "acts": [
+      "DSA"
+    ],
+    "areas": [
+      "Altre normative digitali"
+    ],
+    "topics": [
+      "Piattaforme digitali"
+    ],
+    "seen_at": "2026-12-17T15:00:23.058762+00:00"
+  },
+  {
     "id": "b8c8c880465c00201b58",
     "source": "Garante Privacy — News",
     "title": "Le congratulazioni del Garante italiano a Bruno Gencarelli",
