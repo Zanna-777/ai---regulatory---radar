@@ -1,5 +1,25 @@
 [
   {
+    "id": "b0146bbde595831e4d43",
+    "source": "EDPB — News",
+    "title": "End of year message from EDPB Chair Anu Talus",
+    "published": "2026-12-18",
+    "summary": "When I look back on the year that has just gone by, the first thing that comes to mind is how the interplay between digital innovation and fundamental rights has grown ever more critical. The rapid evolution of technology, coupled with geopolitical changes, underscores the need to uphold data protection as a pillar of trust in our interconnected world. Against this backdrop, the European Data Protection Board (EDPB) believes that competitiveness, innovation and fundamental rights are intrinsically linked. This is why we’ve continued our important work to ensure the General Data Protection Regulation (GDPR) achieves its full potential. Building on the direction set out by our Helsinki statement, we’ve focused on making GDPR compliance easier for small businesses, creating practical tools and providing clear, timely, concise guidance for day-to-day use. As the body bringing all data protection authorities together in Europe, we’ve strengthened consistent enforcement of rules, particularly in cross-border cases. Over the past year, we’ve issued guidance on the data protection implications of many of the big issues currently shaping the current digital landscape – from web scraping in the context of generative AI, and anonymisation, to smart glasses, blockchain technologies, scientific research and more. This year, the EU’s General Court also confirmed for the first time the EDPB’s competence to order, in specific circumstances, pan-European measures to ensure consistent application of the GDPR. It did so when it rejected Meta Platforms Ireland’s bid to overturn an EDPB 2023 ur",
+    "link": "https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en",
+    "acts": [
+      "GDPR"
+    ],
+    "areas": [
+      "Intelligenza artificiale",
+      "Altre normative digitali"
+    ],
+    "topics": [
+      "Intelligenza artificiale",
+      "Privacy"
+    ],
+    "seen_at": "2026-12-18T13:58:44.121985+00:00"
+  },
+  {
     "id": "c756027242829a61e1b7",
     "source": "EDPB — News",
     "title": "Polish DPA fines Lumus Foundation EUR 5 220 for breach notification and DPO failures",
