@@ -1,5 +1,21 @@
 [
   {
+    "id": "971ddbc3e2dfc35b573e",
+    "source": "Garante Privacy — News",
+    "title": "Email aziendali e conservazione dei metadati. Positiva la decisione di Microsoft",
+    "published": "2026-12-22",
+    "summary": "Email aziendali e conservazione dei metadati. Positiva la decisione di Microsoft Dall’8 gennaio 2027 i datori di lavoro potranno scegliere tra tre periodi di conservazione: 7, 21 o 90 giorni Apprezzamento del Garante Privacy per la decisione di Micr...",
+    "link": "https://www.gpdp.it/garante/doc.jsp?ID=10339132",
+    "acts": [],
+    "areas": [
+      "Altre normative digitali"
+    ],
+    "topics": [
+      "Privacy"
+    ],
+    "seen_at": "2026-12-22T16:54:52.880496+00:00"
+  },
+  {
     "id": "24f3170e9f12286558db",
     "source": "Garante Privacy — News",
     "title": "Attenti a smart toys e giocattoli con Intelligenza artificiale. I consigli del Garante",
@@ -106,6 +122,24 @@
       "Privacy"
     ],
     "seen_at": "2026-12-17T17:51:19.166768+00:00"
+  },
+  {
+    "id": "a9a8df455b2f60902af3",
+    "source": "EDPB — News",
+    "title": "L’EDPB adotta un parere sul trattamento dei dati personali relativi ai reati e approva i criteri di certificazione “GDPR processor” dell’autorità francese di protezione dei dati come sigillo europeo per la protezione dei dati",
+    "published": "2026-12-16",
+    "summary": "Bruxelles, 16 dicembre – Nel corso della sua ultima sessione plenaria, l’EDPB ha adottato un parere sull’art. 10 RGPD a seguito di una richiesta presentata al Comitato dall’autorità svedese di protezione dei dati (APD) ai sensi dell’art. 64, paragrafo 2, RGPD. L’art. 64, paragrafo 2, RGPD prevede che qualsiasi APD possa chiedere al Comitato di emettere un parere su questioni di applicazione generale o che producono effetti in più di uno Stato membro. Il parere affronta situazioni in cui titolari o responsabili del trattamento trattano dati personali relativi a comportamenti che potrebbero costituire reato, ma che non sono ancora stati oggetto di alcun procedimento penale. La segnalazione di un potenziale reato alle autorità competenti può essere uno dei principali obiettivi del trattamento dei dati personali in tali situazioni, oppure il trattamento può avvenire in modo incidentale nel corso delle normali attività del titolare o del responsabile del trattamento. L’APD svedese ha sollevato la questione se, e a quali condizioni, la protezione rafforzata prevista dall’art. 10 RGPD si applichi al trattamento di tali dati. I pareri ai sensi dell’art. 64 sono fondamentali per la nostra missione di garantire un’applicazione coerente del RGPD in tutta Europa. Alcune APD hanno sottolineato che l’attuale mancanza di coerenza deriva dal diritto nazionale o dalla giurisprudenza. Hanno informato l’EDPB che si rivolgeranno ai rispettivi governi per suggerire modifiche legislative in linea con il parere e, ove applicabile, ai portatori di interessi già oggetto di decisioni nazionali. Ciò ",
+    "link": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_it",
+    "acts": [
+      "GDPR"
+    ],
+    "areas": [
+      "Altre normative digitali"
+    ],
+    "topics": [
+      "Privacy"
+    ],
+    "seen_at": "2026-12-22T16:54:52.880335+00:00"
   },
   {
     "id": "9a5c2056b4c56b768923",
