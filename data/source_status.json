@@ -1,32 +1,32 @@
 {
   "EDPB — News": {
     "status": "ok",
-    "last_checked": "2026-12-24T03:25:08+00:00",
-    "last_success": "2026-12-24T03:25:08+00:00"
+    "last_checked": "2026-12-24T11:38:27+00:00",
+    "last_success": "2026-12-24T11:38:27+00:00"
   },
   "EUR-Lex — Legislazione PE/Consiglio": {
-    "status": "ok",
-    "last_checked": "2026-12-24T03:25:09+00:00",
+    "status": "error",
+    "last_checked": "2026-12-24T11:38:28+00:00",
     "last_success": "2026-12-24T03:25:09+00:00"
   },
   "Commissione europea — News": {
     "status": "ok",
-    "last_checked": "2026-12-24T03:25:10+00:00",
-    "last_success": "2026-12-24T03:25:10+00:00"
+    "last_checked": "2026-12-24T11:38:53+00:00",
+    "last_success": "2026-12-24T11:38:53+00:00"
   },
   "Consiglio dell'UE — Comunicati stampa": {
     "status": "ok",
-    "last_checked": "2026-12-24T03:25:10+00:00",
-    "last_success": "2026-12-24T03:25:10+00:00"
+    "last_checked": "2026-12-24T11:38:53+00:00",
+    "last_success": "2026-12-24T11:38:53+00:00"
   },
   "Garante Privacy — News": {
     "status": "ok",
-    "last_checked": "2026-12-24T03:25:11+00:00",
-    "last_success": "2026-12-24T03:25:11+00:00"
+    "last_checked": "2026-12-24T11:38:54+00:00",
+    "last_success": "2026-12-24T11:38:54+00:00"
   },
   "EUR-Lex — Proposte della Commissione": {
-    "status": "ok",
-    "last_checked": "2026-12-24T03:25:12+00:00",
+    "status": "error",
+    "last_checked": "2026-12-24T11:38:55+00:00",
     "last_success": "2026-12-24T03:25:12+00:00"
   },
   "EUR-Lex — Gazzetta ufficiale, serie L": {
@@ -35,23 +35,23 @@
     "last_success": "2026-11-23T08:49:33+00:00"
   },
   "EUR-Lex — Gazzetta ufficiale UE, serie L": {
-    "status": "ok",
-    "last_checked": "2026-12-24T03:25:13+00:00",
+    "status": "error",
+    "last_checked": "2026-12-24T11:39:21+00:00",
     "last_success": "2026-12-24T03:25:13+00:00"
   },
   "Commissione europea — AI Act Service Desk": {
     "status": "ok",
-    "last_checked": "2026-12-24T03:25:13+00:00",
-    "last_success": "2026-12-24T03:25:13+00:00"
+    "last_checked": "2026-12-24T11:39:46+00:00",
+    "last_success": "2026-12-24T11:39:46+00:00"
   },
   "Commissione europea — Shaping Europe's Digital Future": {
     "status": "ok",
-    "last_checked": "2026-12-24T03:25:14+00:00",
-    "last_success": "2026-12-24T03:25:14+00:00"
+    "last_checked": "2026-12-24T11:39:46+00:00",
+    "last_success": "2026-12-24T11:39:46+00:00"
   },
   "AgID — Notizie": {
     "status": "ok",
-    "last_checked": "2026-12-24T03:25:14+00:00",
-    "last_success": "2026-12-24T03:25:14+00:00"
+    "last_checked": "2026-12-24T11:39:47+00:00",
+    "last_success": "2026-12-24T11:39:47+00:00"
   }
 }
