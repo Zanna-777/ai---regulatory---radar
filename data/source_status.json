@@ -1,33 +1,33 @@
 {
   "EDPB — News": {
     "status": "ok",
-    "last_checked": "2027-01-01T11:18:19+00:00",
-    "last_success": "2027-01-01T11:18:19+00:00"
+    "last_checked": "2027-01-01T19:57:51+00:00",
+    "last_success": "2027-01-01T19:57:51+00:00"
   },
   "EUR-Lex — Legislazione PE/Consiglio": {
     "status": "ok",
-    "last_checked": "2027-01-01T11:18:20+00:00",
-    "last_success": "2027-01-01T11:18:20+00:00"
+    "last_checked": "2027-01-01T19:57:51+00:00",
+    "last_success": "2027-01-01T19:57:51+00:00"
   },
   "Commissione europea — News": {
     "status": "ok",
-    "last_checked": "2027-01-01T11:18:20+00:00",
-    "last_success": "2027-01-01T11:18:20+00:00"
+    "last_checked": "2027-01-01T19:57:52+00:00",
+    "last_success": "2027-01-01T19:57:52+00:00"
   },
   "Consiglio dell'UE — Comunicati stampa": {
     "status": "ok",
-    "last_checked": "2027-01-01T11:18:22+00:00",
-    "last_success": "2027-01-01T11:18:22+00:00"
+    "last_checked": "2027-01-01T19:57:53+00:00",
+    "last_success": "2027-01-01T19:57:53+00:00"
   },
   "Garante Privacy — News": {
     "status": "ok",
-    "last_checked": "2027-01-01T11:18:23+00:00",
-    "last_success": "2027-01-01T11:18:23+00:00"
+    "last_checked": "2027-01-01T19:57:53+00:00",
+    "last_success": "2027-01-01T19:57:53+00:00"
   },
   "EUR-Lex — Proposte della Commissione": {
     "status": "ok",
-    "last_checked": "2027-01-01T11:18:24+00:00",
-    "last_success": "2027-01-01T11:18:24+00:00"
+    "last_checked": "2027-01-01T19:57:55+00:00",
+    "last_success": "2027-01-01T19:57:55+00:00"
   },
   "EUR-Lex — Gazzetta ufficiale, serie L": {
     "status": "ok",
@@ -36,22 +36,22 @@
   },
   "EUR-Lex — Gazzetta ufficiale UE, serie L": {
     "status": "ok",
-    "last_checked": "2027-01-01T11:18:25+00:00",
-    "last_success": "2027-01-01T11:18:25+00:00"
+    "last_checked": "2027-01-01T19:57:55+00:00",
+    "last_success": "2027-01-01T19:57:55+00:00"
   },
   "Commissione europea — AI Act Service Desk": {
     "status": "ok",
-    "last_checked": "2027-01-01T11:18:26+00:00",
-    "last_success": "2027-01-01T11:18:26+00:00"
+    "last_checked": "2027-01-01T19:57:56+00:00",
+    "last_success": "2027-01-01T19:57:56+00:00"
   },
   "Commissione europea — Shaping Europe's Digital Future": {
     "status": "ok",
-    "last_checked": "2027-01-01T11:18:26+00:00",
-    "last_success": "2027-01-01T11:18:26+00:00"
+    "last_checked": "2027-01-01T19:57:56+00:00",
+    "last_success": "2027-01-01T19:57:56+00:00"
   },
   "AgID — Notizie": {
     "status": "ok",
-    "last_checked": "2027-01-01T11:18:27+00:00",
-    "last_success": "2027-01-01T11:18:27+00:00"
+    "last_checked": "2027-01-01T19:57:57+00:00",
+    "last_success": "2027-01-01T19:57:57+00:00"
   }
 }
